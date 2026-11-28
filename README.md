@@ -1,15 +1,9 @@
 
-# Hi, I'm Vivian 👋
+# Hey, I'm Vivian 🙏
 
-I'm an **MEng Computing (AI & ML) graduate from Imperial College London**.
+I'm interested in quantitative development & research engineering. I'm currently implementing the optimal market making strategy from this paper for fun https://arxiv.org/pdf/2510.26438. My master's thesis project was both a systematic benchmarking framework and an algorithm to minimise performance of expensive simulations via optimal hardware + software configuration selection. I enjoy programming in Python for it's simplicity. I spent some time improving this skill at a hedge fund last year whilst also having exposure to a commodities trading desk. I'm also developing my C++ knowledge by extending my benchmarking framework with a distributed runner.
 
-### 💼 Experience
-
-- **Elliott Investment Management** — Developed production Python and Go data pipelines for front-office trading teams. Optimised an options data pipeline, reducing runtime by **93% (6 hours → 25 minutes)**.
-- **J.P. Morgan** — Enhanced an internal Data Modelling Language used by 400+ developers across Markets & Equities, and developed a Scala proof of concept for ontology-based data modelling.
-- **Imperial College London × HSBC** — Designed a modular Monte Carlo benchmarking framework for derivatives pricing, evaluating computational performance, scalability, and cloud costs.
-
-### 🚀 Featured Projects
+### Featured Projects from over the years
 
 - **[Monte Carlo Benchmarking Framework](https://github.com/Vivian-Lopez/Monte-Carlo-and-Automatic-Differentiation-Systematic-Benchmarking-Framework)**  
   Multi-language framework for benchmarking Monte Carlo simulation engines, with automatic differentiation support and performance evaluation. [Extending in a separate repo with a distributed benchmarking runner]
@@ -23,15 +17,7 @@ I'm an **MEng Computing (AI & ML) graduate from Imperial College London**.
 - **[Promptopia](https://github.com/Vivian-Lopez/Promptopia)**  
   Full-stack Next.js application for creating, sharing, and managing AI prompts.
 
-### 🛠️ Technologies
-
-**Languages:** Python, Go, Scala, SQL, C++, Rust, TypeScript/JavaScript
-
-**Tools & Platforms:** AWS, GCP, Git, Linux, Streamlit, Dagster
-
-**Interests:** Backend Systems · Performance Optimisation · Quantitative Finance · Machine Learning
-
-### 📫 Connect
+### Here's my LinkedIn and email if you'd like to connect :)
 
 - **LinkedIn:** [linkedin.com/in/vivian-l-7a4293243](https://www.linkedin.com/in/vivian-l-7a4293243/)
 - **Email:** [vivianlopez777@gmail.com](mailto:vivianlopez777@gmail.com)
