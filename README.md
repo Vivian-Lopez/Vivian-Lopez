@@ -1,7 +1,7 @@
 
 # Hey, I'm Vivian 🎄
 
-I'm interested in quantitative development & research engineering. My master's thesis project was both a systematic benchmarking framework and an algorithm to minimise performance of expensive simulations via optimal hardware + software configuration selection. I enjoy programming in Python and C++.
+I enjoy programming in Python and C++. My master's thesis project was both a systematic benchmarking framework and an algorithm to minimise performance of expensive simulations via optimal hardware + software configuration selection.
 
 ### Here's my LinkedIn and email if you'd like to connect :)
 
