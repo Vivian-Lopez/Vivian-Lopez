@@ -1,7 +1,7 @@
 
 # Hey, I'm Vivian 🎄
 
-I enjoy programming in Python and C++. My master's thesis project was both a systematic benchmarking framework and an algorithm to minimise performance of expensive simulations via optimal hardware + software configuration selection.
+I enjoy programming in Python and C++. My master's thesis project answered the research question: How can we efficiently identify near-optimal software and hardware configurations for Monte Carlo workloads with automatic differentiation, while minimising benchmarking cost?
 
 ### Here's my LinkedIn and email if you'd like to connect :)
 
