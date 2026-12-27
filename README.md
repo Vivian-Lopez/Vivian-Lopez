@@ -1,7 +1,7 @@
 
 # Hey, I'm Vivian 🎄
 
-My favourite languages are C++ and Python. My master's thesis project answered the research question: How can we efficiently identify near-optimal software and hardware configurations for Monte Carlo workloads with automatic differentiation, while minimising benchmarking cost? I am working on a limit order book in C++ at the moment.
+My favourite languages are C++ and Python. My master's thesis project answered the research question: How can we efficiently identify near-optimal software and hardware configurations for Monte Carlo workloads with automatic differentiation, while minimising benchmarking cost. I am working on a limit order book in C++ at the moment.
 
 ### Here's my LinkedIn and email if you'd like to connect
 
